@@ -1,21 +1,21 @@
 class Ddalab < Formula
   desc "Delay differential analysis of neurophysiological recordings: the ddalab command-line tool"
   homepage "https://ddalab.org/"
-  version "2.9.0"
+  version "2.10.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sdraeger/DDALAB/releases/download/v2.9.0/ddalab-aarch64-apple-darwin.tar.xz"
-      sha256 "330e16df67b2395b1287f8d3392225a9b6ce73e5d1805778f43e9d9926980cf2"
+      url "https://github.com/sdraeger/DDALAB/releases/download/v2.10.2/ddalab-aarch64-apple-darwin.tar.xz"
+      sha256 "a9a74222cc9c092ed490f26eb559eb826cecaaadaae5b7a3e511a51c602190ef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sdraeger/DDALAB/releases/download/v2.9.0/ddalab-x86_64-apple-darwin.tar.xz"
-      sha256 "6c36e2e48d1c6af277f251db86ab294155390027b4e665dd666abfbdba1bd0ef"
+      url "https://github.com/sdraeger/DDALAB/releases/download/v2.10.2/ddalab-x86_64-apple-darwin.tar.xz"
+      sha256 "6c4f1e03af7a78ea1c708e28e012f45a76eb3aba5f696ccb16773c57606ea7a6"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/sdraeger/DDALAB/releases/download/v2.9.0/ddalab-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f2141616f0b52bd2fb72806d3a640ed4cef88ae05a8ad1d9dc701f0e4c3e4783"
+      url "https://github.com/sdraeger/DDALAB/releases/download/v2.10.2/ddalab-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c8a32833b8a157b962ef9b78d2f77410dabf87d4d2d10280ed0b4bf4e90e6c31"
     end
   end
   license "MIT"
